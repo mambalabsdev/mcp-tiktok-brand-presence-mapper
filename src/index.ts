@@ -236,6 +236,7 @@ server.registerTool(
       openWorldHint: true,
     },
     inputSchema: {
+      company_domains: z.array(z.string()).optional().describe("Optional. A list of bare company domains, one per line, for example shopify.com. One row per domain. When this list is filled it is used instead of the single Company Domain field."),
       handle: z.string()
         .optional()
         .describe("The TikTok handle, with or without the leading @, for example shopify. This is the PRIMARY input: only 4 of 14 B2B homepages declare a TikTok link, so supplying the handle is both cheaper and far more reliable than asking the actor to find it."),
@@ -257,11 +258,12 @@ server.registerTool(
       max_charge_usd: MAX_CHARGE_USD,
     },
   },
-  async ({ handle, company_domain, company_name, includeFollowerCounts, skipCache, escalateOnBlock, max_charge_usd }) => {
+  async ({ handle, company_domain, company_name, includeFollowerCounts, skipCache, escalateOnBlock, max_charge_usd, company_domains }) => {
     return runActor(
       "fco8FvoJcSafbeyd1",
       "TikTok Brand Presence Mapper",
       compact({
+        company_domains,
         handle,
         company_domain,
         company_name,
