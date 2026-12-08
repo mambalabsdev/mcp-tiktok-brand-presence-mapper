@@ -1,0 +1,25 @@
+{
+  "name": "mcp-tiktok-brand-presence-mapper",
+  "version": "1.2.2",
+  "description": "MCP server for the Mamba Labs TikTok Brand Presence Mapper actor on Apify. Resolve a TikTok handle or a company domain to the brand account with follower, like and video counts.",
+  "mcpServers": {
+    "mcp-tiktok-brand-presence-mapper": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-tiktok-brand-presence-mapper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
