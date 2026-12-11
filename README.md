@@ -6,6 +6,8 @@
 
 MCP server for the Mamba Labs **TikTok Brand Presence Mapper** actor on Apify.
 
+![TikTok Brand Presence Mapper output sample](docs/screenshots/tiktok-brand-presence-mapper.png)
+
 Resolve a TikTok handle or a company domain to the brand account with follower, like and video counts.
 
 ## What it does
