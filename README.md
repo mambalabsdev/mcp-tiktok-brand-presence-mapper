@@ -10,7 +10,7 @@ Resolve a TikTok handle or a company domain to the brand account with follower, 
 
 ## What it does
 
-Resolve a TikTok handle, or a company domain, to that brand's official TikTok account. Returns follower, following, like and video counts, verification status, display name, bio and the account's outbound bio link, as one flat Clay ready row. Counts above roughly ten thousand are rounded by TikTok and the row flags that. A guessed account that fails the identity check is reported as identity_mismatch with no counts rather than being returned as the company's. Read only; requires an APIFY_TOKEN and consumes Apify credits per call.
+Resolve a TikTok handle, or a company domain, to that brand's official TikTok account. Returns follower, following, like and video counts, likes per video, the account creation date, TikTok Shop and business account flags, verification status, display name, bio and the account's outbound bio link, as one flat Clay ready row. Counts above roughly ten thousand are rounded by TikTok and the row flags that. A guessed account that fails the identity check is reported as identity_mismatch with no counts rather than being returned as the company's. Read only; requires an APIFY_TOKEN and consumes Apify credits per call.
 
 ## Quick start
 
